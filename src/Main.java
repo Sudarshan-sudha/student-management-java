@@ -8,7 +8,7 @@ public class Main {
         ArrayList<Student> students = new ArrayList<>();
 
         while (true) {
-            System.out.println("\n=== Student Management System ===");
+            System.out.println("\n=== Student Management System V2===");
             System.out.println("1. Add Student");
             System.out.println("2. View Students");
             System.out.println("3. Search Student");
